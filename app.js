@@ -32,4 +32,3 @@ choiceButtons.forEach(button => {
 });
 
 
-console.log('sorry guys i forgot to add images')
